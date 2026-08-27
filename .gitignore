@@ -1,0 +1,10 @@
+*.out
+*.o
+.DS_Store
+*.pyc
+__pycache__
+build
+compiled
+out
+.venv
+.env

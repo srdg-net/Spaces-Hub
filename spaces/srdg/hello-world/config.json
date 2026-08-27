@@ -1,0 +1,9 @@
+{
+    "name": "RGB Split Hello World Space",
+    "id": "hello-world-1",
+    "description": "A simple Gradio app that splits an image into its RGB channels as a starting point for your own app.",
+    "version": "1.0.0",
+    "author": "0x4284",
+    "license": "CC Zero, Public Domain",
+    "node": "omega"
+}
